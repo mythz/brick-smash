@@ -1,0 +1,14 @@
+export const CANVAS_WIDTH = 800;
+export const CANVAS_HEIGHT = 600;
+export const PADDLE_Y = 550;
+export const PADDLE_HEIGHT = 15;
+export const BALL_RADIUS = 8;
+export const INITIAL_LIVES = 3;
+export const BRICK_WIDTH = 60;
+export const BRICK_HEIGHT = 20;
+export const BRICK_PADDING = 5;
+export const BRICK_OFFSET_X_BASE = 50;
+export const BRICK_OFFSET_Y = 50;
+export const POWER_UP_SIZE = 20;
+export const POWER_UP_FALL_SPEED = 100;
+export const POWER_UP_DURATION = 10000; // 10 seconds
